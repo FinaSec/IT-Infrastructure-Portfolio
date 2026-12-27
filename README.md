@@ -1,8 +1,8 @@
 # IT Infrastructure Portfolio
 
-**Francisca Tupkeyi | Project Portfolio 1 and 2**
+**Francisca Tupkeyi | Network Design, Windows Server & Web Infrastructure**
 
-These Full Sail University projects use a fictional law firm scenario. I designed the office network and implemented Windows Server and web infrastructure in lab environments. The project pages include screenshots from my coursework and link to the original project reports with password values redacted.
+I designed an office network and implemented Windows Server and web infrastructure in controlled lab environments. The work includes network topology, load balancing, deployment, troubleshooting and hardening. Evidence comes from a fictional law-firm scenario developed during my Full Sail University training; original reports remain available with password values redacted.
 
 | Project | Work documented |
 | --- | --- |
